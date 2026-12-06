@@ -2952,7 +2952,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/1/231/kendama-zaislas-medinis-zalias_3175c5a0754effe18afebd88572b477f.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/1/231/kendama-zaislas-medinis-zalias_f633044dda78722bee9fd405e946080d.jpg]]></image>
       </images>
-      <quantity>160</quantity>
+      <quantity>130</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4260243451465</barcode>
     </product>
@@ -3783,7 +3783,7 @@
       <images>
         <image><![CDATA[https://zuja.lt/image/data/products/5/295/mascaronineles-su-estakadomis-3_295.jpg]]></image>
       </images>
-      <quantity>13</quantity>
+      <quantity>12</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4019359840706</barcode>
     </product>
@@ -10564,7 +10564,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/4/804/yoyo-spinstar-juodas_2477a628dc00302c24b8fabfd2eb2f26.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/4/804/yoyo-spinstar-juodas_e143fe05e718182b554fec5e56a26125.jpg]]></image>
       </images>
-      <quantity>35</quantity>
+      <quantity>34</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4260243182338</barcode>
     </product>
@@ -10636,7 +10636,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/8/808/yoyo-zaislas-arrow-melynas_032f0b3c7b78232cf0527a81c58e4ba9.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/8/808/yoyo-zaislas-arrow-melynas_4d37d9460c58ce1bcee308ffe2b4dc40.jpg]]></image>
       </images>
-      <quantity>50</quantity>
+      <quantity>49</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4260243451472</barcode>
     </product>
@@ -16516,7 +16516,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/4/1234/ludi-manipuliacinis-zaidimas_f8961a636a35b46e5b78490d46e9c422.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/4/1234/ludi-manipuliacinis-zaidimas_4721dd794431f9f5844f9674562a0850.jpg]]></image>
       </images>
-      <quantity>63</quantity>
+      <quantity>60</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300930</barcode>
     </product>
@@ -16536,7 +16536,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/5/1235/ludi-suktukai-3-vnt_33b7e5925911ac6c10e83ae65e39b602.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/5/1235/ludi-suktukai-3-vnt_dd028396b368e80a904578353d288cd8.jpg]]></image>
       </images>
-      <quantity>73</quantity>
+      <quantity>54</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300954</barcode>
     </product>
@@ -16907,7 +16907,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/4/1264/splat-planet-gertuve-dinozauras_07762a33ee4ef6409aacb5f0af2809d2.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/4/1264/splat-planet-gertuve-dinozauras_b6a90d47c864d4986643192e12abef6c.jpg]]></image>
       </images>
-      <quantity>27</quantity>
+      <quantity>25</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639145980</barcode>
     </product>
@@ -19111,7 +19111,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/3/1393/ludi-3d-delione-safari_8b12141d052d5e485ce3dbbc68dc531f.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/3/1393/ludi-3d-delione-safari_93d4780eb7b2246f3baa94a8ebf66448.jpg]]></image>
       </images>
-      <quantity>20</quantity>
+      <quantity>18</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300848</barcode>
     </product>
@@ -19998,7 +19998,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/5/1455/splat-planet-marscaronkineliai-su-flomasteriais-vienaragis-balerina_1455.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/5/1455/splat-planet-marscaronkineliai-su-flomasteriais-vienaragis-balerina_5213a4da8a7482b985af25c6ce795d11.jpg]]></image>
       </images>
-      <quantity>107</quantity>
+      <quantity>106</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639140916</barcode>
     </product>
@@ -21625,7 +21625,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/1/3111/splat-planet-gertuve-vienaragis_ee0ea02a1a1b9235416a61cf6e440a2e.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/1/3111/splat-planet-gertuve-vienaragis_29f72da6f4bb99a68463ba8425e25d25.jpg]]></image>
       </images>
-      <quantity>83</quantity>
+      <quantity>82</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639145973</barcode>
     </product>
@@ -27046,7 +27046,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/5/1464885/metallic-image-8_1754376936.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/5/1464885/image-4_1754376934.jpg]]></image>
       </images>
-      <quantity>46</quantity>
+      <quantity>40</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639148325</barcode>
     </product>
@@ -27069,7 +27069,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/6/1464886/neon-image-8_1754376993.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/6/1464886/image-4_1754376990.jpg]]></image>
       </images>
-      <quantity>24</quantity>
+      <quantity>21</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639148332</barcode>
     </product>
@@ -28568,7 +28568,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/2/1452/arias-lelyte-balerina-42-cm_1452.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/2/1452/arias-lelyte-balerina-42-cm_5c3266611a8d85fd4d5a15382eb17356.jpg]]></image>
       </images>
-      <quantity>1</quantity>
+      <quantity>0</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>8427614653446</barcode>
     </product>
@@ -28616,7 +28616,7 @@
       <images>
         <image><![CDATA[https://zuja.lt/image/data/products/6/1536/lottie-lele-lietaus-mergaite_1536.jpg]]></image>
       </images>
-      <quantity>108</quantity>
+      <quantity>107</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060272131395</barcode>
     </product>
