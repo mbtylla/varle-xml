@@ -15,6 +15,12 @@ STOCK_MAP = {
     "duża ilość": 15
 }
 
+EXCLUDED_EANS = {
+    "5901761123999",
+    "5901761124002",
+    "5901761128666"
+}
+
 def normalize_stock(value):
     if value is None:
         return 0
@@ -59,8 +65,15 @@ with open(TARGET_XML, "r", encoding="utf-8") as f:
 def update_quantity(match):
     product_block = match.group(0)
     barcode_match = re.search(r"<barcode>(.*?)</barcode>", product_block, re.DOTALL)
+
     if barcode_match:
         barcode = barcode_match.group(1).strip()
+
+        # Praleidžiame prekes iš išimčių sąrašo
+        if barcode in EXCLUDED_EANS:
+            print(f"[SKIP] EAN {barcode} - likutis neatnaujinamas.")
+            return product_block
+
         if barcode in stock_dict:
             quantity_new = stock_dict[barcode]
             product_block = re.sub(
@@ -69,6 +82,7 @@ def update_quantity(match):
                 product_block,
                 flags=re.DOTALL
             )
+
     return product_block
 
 xml_text_new = re.sub(r"<product>.*?</product>", update_quantity, xml_text, flags=re.DOTALL)
