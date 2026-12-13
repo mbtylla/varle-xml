@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<MARINI timestamp="2026-12-12T10:55:05.647">
+<MARINI timestamp="2026-12-13T05:55:05.407">
 <b2b>
 <kod>769901</kod>
 <nazwa> KATAREK Maść nawilżająca z prebiotykiem 15g</nazwa>
@@ -1543,7 +1543,7 @@ Opakowanie zawiera 100 szt. woreczków.</opis>
 <nazwa>AKUKU A0003 Płatki kosmetyczne dla niemowląt 60 szt</nazwa>
 <cena>4.94</cena>
 <VAT>23</VAT>
-<ilosc>235</ilosc>
+<ilosc>233</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644000036</EAN>
 <grupa>AKUKU/PIELĘGNACJA</grupa>
@@ -21146,7 +21146,7 @@ WIEK: 3+</opis>
 <nazwa>ARTYK 802505 Bańki mydlane 60 ml HOT WHEELS</nazwa>
 <cena>1.64</cena>
 <VAT>23</VAT>
-<ilosc>13</ilosc>
+<ilosc>12</ilosc>
 <stan>duża ilość</stan>
 <EAN>8007315802505</EAN>
 <grupa>ARTYK</grupa>
@@ -43725,7 +43725,7 @@ Wiek dziecka
 <nazwa>B.O.066 Bezpieczne nożyczki TAKE CARE</nazwa>
 <cena>5.67</cena>
 <VAT>23</VAT>
-<ilosc>8</ilosc>
+<ilosc>7</ilosc>
 <stan>średnia ilość</stan>
 <EAN>5904341200868</EAN>
 <grupa>BABYONO/PIELĘGNACJA</grupa>
@@ -44508,7 +44508,7 @@ Dane techniczne:
 <nazwa>B.O.1079 Waga elektroniczna dla niemowląt</nazwa>
 <cena>68.00</cena>
 <VAT>23</VAT>
-<ilosc>26</ilosc>
+<ilosc>25</ilosc>
 <stan>duża ilość</stan>
 <EAN>5901435415337</EAN>
 <grupa>BABYONO/ELEKTRONIKA/WAGI</grupa>
@@ -68553,7 +68553,7 @@ Długość 180 cm</opis>
 <nazwa>BJ Przyczepa do traktora</nazwa>
 <cena>48.78</cena>
 <VAT>23</VAT>
-<ilosc>5</ilosc>
+<ilosc>4</ilosc>
 <stan>mała ilość</stan>
 <EAN>5904913543270</EAN>
 <grupa>BJ PLASTIK</grupa>
@@ -68565,8 +68565,8 @@ Długość 180 cm</opis>
 <nazwa>BJ Traktor mały</nazwa>
 <cena>144.82</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5904913543010</EAN>
 <grupa>BJ PLASTIK</grupa>
 <opis/>
@@ -74630,7 +74630,7 @@ Bez Bisfenolu A</opis>
 <nazwa>CANPOL 51/034 Tasiemka do smoczka uspokajającego MOUNTAINS green</nazwa>
 <cena>9.90</cena>
 <VAT>23</VAT>
-<ilosc>7</ilosc>
+<ilosc>6</ilosc>
 <stan>średnia ilość</stan>
 <EAN>5901691890299</EAN>
 <grupa>CANPOL/USPOKAJANIE</grupa>
@@ -89265,8 +89265,8 @@ Szerokość opakowania 16 cm</opis>
 <nazwa>COLIBRO Krzesełko do karmienia NOTO AGAVA</nazwa>
 <cena>195.18</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5908214738892</EAN>
 <grupa>COLIBRO</grupa>
 <opis>Dlaczego krzesełko do karmienia dziecka NOTO to świetny wybór?
@@ -94394,7 +94394,7 @@ Cechy:
 <nazwa>Dr.Browns TC01204 Kubek termiczny ze słomką 300ml zielony 12m+</nazwa>
 <cena>36.11</cena>
 <VAT>23</VAT>
-<ilosc>2</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>072239334416</EAN>
 <grupa>DR. BROWN'S/AKCESORIA</grupa>
@@ -136011,7 +136011,7 @@ Cechy produktu:
 <nazwa>KATAREK Adapter + do mocniejszych odkurzaczy pionowych 300W</nazwa>
 <cena>23.17</cena>
 <VAT>8</VAT>
-<ilosc>18</ilosc>
+<ilosc>16</ilosc>
 <stan>duża ilość</stan>
 <EAN>5905279336377</EAN>
 <grupa>ASPIRATORY DO NOSA/KATAREK</grupa>
@@ -136117,7 +136117,7 @@ Art. 38. prawa konsumenta
 <nazwa>KATAREK Adapter do odkurzaczy pionowych 150W</nazwa>
 <cena>23.17</cena>
 <VAT>8</VAT>
-<ilosc>20</ilosc>
+<ilosc>18</ilosc>
 <stan>duża ilość</stan>
 <EAN>5905279336322</EAN>
 <grupa>ASPIRATORY DO NOSA/KATAREK</grupa>
@@ -136275,7 +136275,7 @@ Ampułki soli Katarek Secure+ posiadają innowacyjne, okrągłe zakończenie, kt
 <nazwa>KATAREK Aspirator kataru+adapter do odkurzaczy pionowych VERTICAL</nazwa>
 <cena>54.88</cena>
 <VAT>8</VAT>
-<ilosc>16</ilosc>
+<ilosc>15</ilosc>
 <stan>duża ilość</stan>
 <EAN>5905279336339</EAN>
 <grupa>ASPIRATORY DO NOSA/KATAREK</grupa>
@@ -144390,7 +144390,7 @@ Zdjęcia produktów mają charakter poglądowy, stąd rzeczywisty wygląd może 
 <nazwa>KIECZMERSKI Poduszka do karmienia SWETEREK beż</nazwa>
 <cena>78.05</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>2</ilosc>
 <stan>mała ilość</stan>
 <EAN>5907378114788</EAN>
 <grupa>KIECZMERSKI- MIMINU/POZOSTAŁE</grupa>
@@ -146332,7 +146332,7 @@ MIŚ KRZYŚ to prawdziwy przyjaciel zarówno dla maluszka jak i starszaka. Jest 
 <nazwa>KIECZMERSKI Rogal poduszka bawełna do karmienia i pozycjonowania (rozmiar po obwodzie 195cm)</nazwa>
 <cena>68.29</cena>
 <VAT>23</VAT>
-<ilosc>19</ilosc>
+<ilosc>18</ilosc>
 <stan>duża ilość</stan>
 <EAN>5902021281787</EAN>
 <grupa>KIECZMERSKI- MIMINU/POZOSTAŁE</grupa>
@@ -166811,7 +166811,7 @@ opcja dołączenia pojemnika na pościel, 2 wyjmowane szczeble, 3 poziomy matera
 <nazwa>KLUPŚ Łóżeczko AMELIA II dąb 120x60</nazwa>
 <cena>410.00</cena>
 <VAT>23</VAT>
-<ilosc>57</ilosc>
+<ilosc>55</ilosc>
 <stan>duża ilość</stan>
 <EAN>5901912245273</EAN>
 <grupa>KLUPŚ/MEBLE/ŁÓŻECZKA</grupa>
@@ -177948,8 +177948,8 @@ Kod EAN: 5901912245648</opis>
 <nazwa>LITTLE SKY by KLUPŚ Szafa 3-segmentowa DALIA antracyt-dąb</nazwa>
 <cena>954.00</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5901912245501</EAN>
 <grupa>KLUPŚ/  LITTLE SKY BY KLUPŚ</grupa>
 <opis>Szafa idealna do pokoju młodzieżowego. Szafa wykonana jest w stylu loftowym. Mebel bardzo nowoczesny, wpisujący się w obecne trendy meblarskie.
@@ -178192,7 +178192,7 @@ UWAGA: Marka LOVI rekomenduje karmienie piersią jako najzdrowszą formę podawa
 <nazwa>LOVI 1/599 Kubek z uchwytami 250ml JUNIOR BUDDY BEAR kolor neutralny</nazwa>
 <cena>26.79</cena>
 <VAT>23</VAT>
-<ilosc>4</ilosc>
+<ilosc>3</ilosc>
 <stan>mała ilość</stan>
 <EAN>5903407015996</EAN>
 <grupa>LOVI/PICIE Z KUBKA</grupa>
@@ -219231,7 +219231,7 @@ email: info@pminvestment.pl
 <b2b>
 <kod>5912207</kod>
 <nazwa>MILLY MALLY 6240 Wózek dla lalek Julia Nature</nazwa>
-<cena>25.14</cena>
+<cena>25.79</cena>
 <VAT>23</VAT>
 <ilosc>49</ilosc>
 <stan>duża ilość</stan>
@@ -219309,7 +219309,7 @@ www.pminvestment.pl/manual/julia_manual.pdf</opis>
 <b2b>
 <kod>5912204</kod>
 <nazwa>MILLY MALLY 6241 Wózek dla lalek Natalie Nature</nazwa>
-<cena>59.79</cena>
+<cena>61.32</cena>
 <VAT>23</VAT>
 <ilosc>50</ilosc>
 <stan>duża ilość</stan>
@@ -219396,7 +219396,7 @@ www.pminvestment.pl/manual/natalie_manual.pdf</opis>
 <b2b>
 <kod>5912206</kod>
 <nazwa>MILLY MALLY 6242 Wózek dla lalek Susie Nature</nazwa>
-<cena>56.16</cena>
+<cena>58.10</cena>
 <VAT>23</VAT>
 <ilosc>50</ilosc>
 <stan>duża ilość</stan>
@@ -219473,7 +219473,7 @@ www.pminvestment.pl/manual/susie_manual.pdf
 <b2b>
 <kod>5912203</kod>
 <nazwa>MILLY MALLY 6243 Wózek dla lalek Dori Nature</nazwa>
-<cena>73.71</cena>
+<cena>77.49</cena>
 <VAT>23</VAT>
 <ilosc>132</ilosc>
 <stan>duża ilość</stan>
@@ -219556,7 +219556,7 @@ www.pminvestment.pl/manual/dori_manual.pdf</opis>
 <b2b>
 <kod>5912205</kod>
 <nazwa>MILLY MALLY 6244 Wózek dla lalek Kate Nature</nazwa>
-<cena>68.40</cena>
+<cena>71.03</cena>
 <VAT>23</VAT>
 <ilosc>100</ilosc>
 <stan>duża ilość</stan>
@@ -219641,7 +219641,7 @@ www.pminvestment.pl/manual/kate_manual.pdf</opis>
 <b2b>
 <kod>59116292</kod>
 <nazwa>MILLY MALLY 6244 Wózek dla lalek Kate Pink Flowers</nazwa>
-<cena>68.40</cena>
+<cena>71.03</cena>
 <VAT>23</VAT>
 <ilosc>88</ilosc>
 <stan>duża ilość</stan>
@@ -219652,7 +219652,7 @@ www.pminvestment.pl/manual/kate_manual.pdf</opis>
 <b2b>
 <kod>5912535</kod>
 <nazwa>MILLY MALLY 6245 Wózek dla lalek Alice Nature</nazwa>
-<cena>91.60</cena>
+<cena>96.29</cena>
 <VAT>23</VAT>
 <ilosc>96</ilosc>
 <stan>duża ilość</stan>
@@ -221387,7 +221387,7 @@ www.pminvestment.pl/manual/ultimate_manual.pdf</opis>
 <b2b>
 <kod>5913961</kod>
 <nazwa>MILLY MALLY 6260 Centrum aktywności Twist Galactic</nazwa>
-<cena>173.62</cena>
+<cena>180.29</cena>
 <VAT>23</VAT>
 <ilosc>21</ilosc>
 <stan>duża ilość</stan>
@@ -240098,7 +240098,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116291</kod>
 <nazwa>MILLY MALLY 7104 Wózek dla lalek Julia Pink Flowers</nazwa>
-<cena>25.14</cena>
+<cena>25.78</cena>
 <VAT>23</VAT>
 <ilosc>50</ilosc>
 <stan>duża ilość</stan>
@@ -240109,7 +240109,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116293</kod>
 <nazwa>MILLY MALLY 7105 Wózek dla lalek Natalie Pink Flowers</nazwa>
-<cena>59.79</cena>
+<cena>61.32</cena>
 <VAT>23</VAT>
 <ilosc>72</ilosc>
 <stan>duża ilość</stan>
@@ -240120,7 +240120,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116294</kod>
 <nazwa>MILLY MALLY 7106 Wózek dla lalek Susie Pink Flowers</nazwa>
-<cena>55.95</cena>
+<cena>58.10</cena>
 <VAT>23</VAT>
 <ilosc>150</ilosc>
 <stan>duża ilość</stan>
@@ -240131,7 +240131,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116290</kod>
 <nazwa>MILLY MALLY 7107 Wózek dla lalek Dori Pink Flowers</nazwa>
-<cena>73.71</cena>
+<cena>77.49</cena>
 <VAT>23</VAT>
 <ilosc>189</ilosc>
 <stan>duża ilość</stan>
@@ -240142,7 +240142,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116289</kod>
 <nazwa>MILLY MALLY 7109 Wózek dla lalek Alice Pink Flowers</nazwa>
-<cena>91.60</cena>
+<cena>96.29</cena>
 <VAT>23</VAT>
 <ilosc>144</ilosc>
 <stan>duża ilość</stan>
@@ -240153,7 +240153,7 @@ Waga brutto: 2,1 kg</opis>
 <b2b>
 <kod>59116295</kod>
 <nazwa>MILLY MALLY 7110 Zestaw dla lalek Elsa Pink Flowers</nazwa>
-<cena>89.07</cena>
+<cena>93.64</cena>
 <VAT>23</VAT>
 <ilosc>72</ilosc>
 <stan>duża ilość</stan>
@@ -264324,8 +264324,8 @@ Butelka NUK z uchwytem to doskonały wybór na etap nauki samodzielnego picia  �
 <nazwa>NUK POP102153981 Butelka 150ml z uchwytem +6m MIKI</nazwa>
 <cena>45.49</cena>
 <VAT>23</VAT>
-<ilosc>6</ilosc>
-<stan>średnia ilość</stan>
+<ilosc>5</ilosc>
+<stan>mała ilość</stan>
 <EAN>4008600446262</EAN>
 <grupa>NUK/BUTELKI I KUBKI/BUTELKI</grupa>
 <opis>Butelka NUK o pojemności 150 ml to idealne rozwiązanie dla dzieci od 6. miesiąca życia, które rozpoczynają naukę samodzielnego picia. Dzięki praktycznemu, ergonomicznemu uchwytowi butelka jest łatwa do trzymania przez małe rączki, wspierając rozwój koordynacji i samodzielności dziecka. Subtelny, popielaty kolor z motywem Myszki Miki nadaje jej nowoczesny i przyjazny wygląd.
@@ -265059,7 +265059,7 @@ Zabawki Oball™ to pewność, że Twoje dziecko bawi się bezpiecznymi i rozwij
 <nazwa>Odcisk Bobasa - Potrójna Ramka z Glinką Biała</nazwa>
 <cena>39.24</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>5901436568131</EAN>
 <grupa>ODCISK BOBASA</grupa>
@@ -287277,7 +287277,7 @@ Składana elastyczna część – elastomer</opis>
 <nazwa>TEGA FF-001-111 Nocnik antypoślizgowy LEŚNA OPOWIEŚĆ j.beżowy</nazwa>
 <cena>13.16</cena>
 <VAT>23</VAT>
-<ilosc>10</ilosc>
+<ilosc>9</ilosc>
 <stan>średnia ilość</stan>
 <EAN>5902963015150</EAN>
 <grupa>TEGA/NOCNIKI</grupa>
@@ -287520,7 +287520,7 @@ Składana elastyczna część – elastomer</opis>
 <nazwa>TEGA FF-004-111 Wanna dziecięca  86 cm LEŚNA OPOWIEŚĆ j.beżowy</nazwa>
 <cena>25.00</cena>
 <VAT>23</VAT>
-<ilosc>32</ilosc>
+<ilosc>31</ilosc>
 <stan>duża ilość</stan>
 <EAN>5902963015006</EAN>
 <grupa>TEGA/WANNY</grupa>
@@ -295974,8 +295974,8 @@ instrukcja</opis>
 <nazwa>TREFL 01906 Gra Anonimo Junior</nazwa>
 <cena>29.62</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5900511019063</EAN>
 <grupa>TREFL</grupa>
 <opis>Anonimo Junior to niebanalna gra rodzinna przygotowana z myślą o najmłodszych graczach. Każdy z graczy zakłada opaskę z postacią na swoją głowę i próbuje odgadnąć kim jest! Którą z postaci z legend i baśni jesteś? Zadawaj pytania i baw się z Anonimo Junior!
@@ -311012,7 +311012,7 @@ dł: 168mm x wys: 160mm x szer: 95mm
 <nazwa>Viga 44020 PolarB Labirynt przestrzenny Zoo - przeplatanka edukacyjna</nazwa>
 <cena>29.94</cena>
 <VAT>23</VAT>
-<ilosc>2</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>6971608440205</EAN>
 <grupa>VIGA</grupa>
@@ -311123,8 +311123,8 @@ Waga
 <nazwa>VIGA 44030 PolarB Kostka edukacyjna z labiryntem przestrzennym</nazwa>
 <cena>68.99</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>6971608440304</EAN>
 <grupa>VIGA</grupa>
 <opis>Kostka edukacyjna z labiryntem przestrzennym od firmy Viga to idealny prezent, który ucieszy każde dziecko. Ta funkcjonalna zabawka zapewni Waszemu maluchowi rozrywkę na wiele godzin. Każdy z boków sześcianu to inna zabawa. Dziecko samo decyduje, czym w danym momencie chce się bawić.
@@ -311651,7 +311651,7 @@ Wymiary produktu	132 x 100 x 18 (cm)
 <nazwa>VIGA 44070 PolarB Układanka wieża</nazwa>
 <cena>22.75</cena>
 <VAT>23</VAT>
-<ilosc>5</ilosc>
+<ilosc>4</ilosc>
 <stan>mała ilość</stan>
 <EAN>6971608440700</EAN>
 <grupa>VIGA</grupa>
@@ -312710,7 +312710,7 @@ Waga:	0.3 kg</opis>
 <nazwa>VIGA 44223 PolarB Drewniany samochodzik zielony</nazwa>
 <cena>11.78</cena>
 <VAT>23</VAT>
-<ilosc>12</ilosc>
+<ilosc>11</ilosc>
 <stan>duża ilość</stan>
 <EAN>6971608442230</EAN>
 <grupa>VIGA</grupa>
@@ -312739,7 +312739,7 @@ Waga:	0.3 kg</opis>
 <nazwa>VIGA 44224 PolarB Drewniany samochodzik niebieski</nazwa>
 <cena>11.72</cena>
 <VAT>23</VAT>
-<ilosc>4</ilosc>
+<ilosc>3</ilosc>
 <stan>mała ilość</stan>
 <EAN>6971608442247</EAN>
 <grupa>VIGA</grupa>
@@ -312768,7 +312768,7 @@ Waga:	0.3 kg</opis>
 <nazwa>VIGA 44225 PolarB Drewniany samochodzik brązowy</nazwa>
 <cena>11.65</cena>
 <VAT>23</VAT>
-<ilosc>10</ilosc>
+<ilosc>9</ilosc>
 <stan>średnia ilość</stan>
 <EAN>6971608442254</EAN>
 <grupa>VIGA</grupa>
@@ -314435,7 +314435,7 @@ Waga
 <nazwa>VIGA 44301 Trójkąt aktywności - drewniana zabawka edukacyjna</nazwa>
 <cena>41.13</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>6971608443015</EAN>
 <grupa>VIGA</grupa>
@@ -314826,8 +314826,8 @@ Waga
 <nazwa>Viga 44310 Labirynt koralikowy na kółkach - Słoń</nazwa>
 <cena>15.16</cena>
 <VAT>23</VAT>
-<ilosc>6</ilosc>
-<stan>średnia ilość</stan>
+<ilosc>5</ilosc>
+<stan>mała ilość</stan>
 <EAN>6971608443107</EAN>
 <grupa>VIGA</grupa>
 <opis>Uroczy labirynt koralikowy w kształcie słonia to idealna pierwsza zabawka edukacyjna dla malucha już od 12. miesiąca życia. Łączy w sobie funkcję labiryntu z koralikami oraz jeździka do pchania, zapewniając podwójną radość z zabawy. Dziecko może przesuwać kolorowe koraliki po pałąku lub toczyć zabawkę po podłodze, rozwijając swoje umiejętności ruchowe. Naturalne drewno bukowe i zaokrąglone krawędzie gwarantują bezpieczeństwo podczas zabawy. To doskonały wybór dla rodziców szukających trwałej, estetycznej i edukacyjnej zabawki.
@@ -318902,7 +318902,7 @@ białe Autko Policja</opis>
 <nazwa>VTECH 61172 Zestaw Kaskaderski</nazwa>
 <cena>145.77</cena>
 <VAT>23</VAT>
-<ilosc>2</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>5900511611724</EAN>
 <grupa>V-TECH</grupa>
@@ -329850,7 +329850,7 @@ Wymiary opakowania	52,5 × 33,5 × 22 (cm)</opis>
 <nazwa>WOOPIE 47597 Pchacz chodzik Stoilk Edukacyjny hulajnoga</nazwa>
 <cena>124.80</cena>
 <VAT>23</VAT>
-<ilosc>2</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>5904326947597</EAN>
 <grupa>WOOPIE</grupa>
