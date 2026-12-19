@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<MARINI timestamp="2026-12-18T20:55:05.357">
+<MARINI timestamp="2026-12-19T20:55:05.203">
 <b2b>
 <kod>769901</kod>
 <nazwa> KATAREK Maść nawilżająca z prebiotykiem 15g</nazwa>
@@ -1775,7 +1775,7 @@ Wyprodukowany w UE</opis>
 <nazwa>AKUKU A0157 Szczoteczka do zębów 0-2 lat mint</nazwa>
 <cena>4.38</cena>
 <VAT>23</VAT>
-<ilosc>13</ilosc>
+<ilosc>12</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644001576</EAN>
 <grupa>AKUKU/PIELĘGNACJA</grupa>
@@ -2953,7 +2953,7 @@ Wymiary: 12 × 12 cm
 <nazwa>AKUKU A0481 Książeczka sensoryczna ANIMAL KINGDOM</nazwa>
 <cena>18.65</cena>
 <VAT>23</VAT>
-<ilosc>174</ilosc>
+<ilosc>173</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644004812</EAN>
 <grupa>AKUKU/ZABAWKI</grupa>
@@ -3087,7 +3087,7 @@ Pojemność 250 ml</opis>
 <nazwa>AKUKU A0500 Podkład jednorazowy 40x60 Baby Soft 15 szt</nazwa>
 <cena>8.33</cena>
 <VAT>23</VAT>
-<ilosc>326</ilosc>
+<ilosc>325</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644005000</EAN>
 <grupa>AKUKU/PODKŁADY I CERATKI</grupa>
@@ -3491,7 +3491,7 @@ Ostrzeżenie! Produkt nie jest zabawką. Należy go stosować wyłącznie pod na
 <nazwa>AKUKU A0582 Tasiemka do smoczka Kotki</nazwa>
 <cena>8.12</cena>
 <VAT>23</VAT>
-<ilosc>50</ilosc>
+<ilosc>49</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644005826</EAN>
 <grupa>AKUKU/POZOSTAŁE</grupa>
@@ -6084,7 +6084,7 @@ Opakowanie: 2 l
 <nazwa>AKUKU A0733 Płyn do płukania odzieży dziecięcej 2 l</nazwa>
 <cena>15.12</cena>
 <VAT>23</VAT>
-<ilosc>14</ilosc>
+<ilosc>13</ilosc>
 <stan>duża ilość</stan>
 <EAN>5907644007332</EAN>
 <grupa>AKUKU/POZOSTAŁE</grupa>
@@ -26329,7 +26329,7 @@ Smoczek z regulacją przepływu (2 prędkości):
 <nazwa>AVENT SCY962/02 Smoczek Responsywny Natural slow 2 ( 0+)</nazwa>
 <cena>20.78</cena>
 <VAT>5</VAT>
-<ilosc>125</ilosc>
+<ilosc>124</ilosc>
 <stan>duża ilość</stan>
 <EAN>8710103985099</EAN>
 <grupa>AVENT/SMOCZKI I USTNIKI/SMOCZKI DO BUTELEK</grupa>
@@ -47752,7 +47752,7 @@ wykonane z bezpiecznych materiałów</opis>
 <nazwa>B.O.1655 Szczotka z naturalnego włosia średnio miękka</nazwa>
 <cena>14.60</cena>
 <VAT>23</VAT>
-<ilosc>63</ilosc>
+<ilosc>62</ilosc>
 <stan>duża ilość</stan>
 <EAN>5901435417379</EAN>
 <grupa>BABYONO/PIELĘGNACJA</grupa>
@@ -49222,7 +49222,7 @@ Wiek dziecka
 <nazwa>B.O.1676 Zawieszka kontrastowa MAUSE</nazwa>
 <cena>18.00</cena>
 <VAT>23</VAT>
-<ilosc>21</ilosc>
+<ilosc>20</ilosc>
 <stan>duża ilość</stan>
 <EAN>5901435418307</EAN>
 <grupa>BABYONO/ZABAWKI</grupa>
@@ -74500,7 +74500,7 @@ Przezroczysty pojemnik gruszki pozawala zobaczyć jego zawartość oraz ułatwia
 <nazwa>CANPOL 56/159 Pierwsza szczoteczka do zębów z wypustkami masującymi w pojemniku</nazwa>
 <cena>5.80</cena>
 <VAT>23</VAT>
-<ilosc>10</ilosc>
+<ilosc>9</ilosc>
 <stan>średnia ilość</stan>
 <EAN>5903407561592</EAN>
 <grupa>CANPOL/PIELĘGNACJA</grupa>
@@ -92774,7 +92774,7 @@ dla dzieci od 0-3 lat.</opis>
 <nazwa>Dr.Browns HG126 Silikonowa szczoteczka do czyszczenia zębów z pudełkiem zielona</nazwa>
 <cena>12.99</cena>
 <VAT>23</VAT>
-<ilosc>5</ilosc>
+<ilosc>4</ilosc>
 <stan>mała ilość</stan>
 <EAN>072239327685</EAN>
 <grupa>DR. BROWN'S/AKCESORIA</grupa>
@@ -117932,8 +117932,8 @@ Wszelkie zatrzaski i napy, które stosujemy w naszych wyrobach nie zawierają Ni
 <nazwa>EWA 932741 Czapka Run&amp;Fun prążek krem S</nazwa>
 <cena>17.67</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5905359932741</EAN>
 <grupa> UBRANKA/EWA KLUCZE/CZAPKI</grupa>
 <opis>Czapka dziecięca wykonana z rozciągliwej dwu warstwowej bawełny. Z przodu czapki znajduje się naszywka wykonana tak, aby nie podrażniać delikatnej skóry dziecka.
@@ -124229,7 +124229,7 @@ Cechy produktu:
 <nazwa>GILIGUMS GG 30088 Gryzak truskawka</nazwa>
 <cena>15.52</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>2</ilosc>
 <stan>mała ilość</stan>
 <EAN>5905692300887</EAN>
 <grupa>DUMEL/GILIGUMS</grupa>
@@ -145685,7 +145685,7 @@ PRODUKT POLSKI, PRODUKT ANTYALERGICZNY
 <nazwa>KIECZMERSKI Rożek usztywniony 75x75 cm MIMINU DESIGN Misiowe Sny błękit bawełna 100%</nazwa>
 <cena>44.51</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>2</ilosc>
 <stan>mała ilość</stan>
 <EAN/>
 <grupa>KIECZMERSKI- MIMINU/ROŻKI</grupa>
@@ -148294,7 +148294,7 @@ Po złożeniu: 13 × 77 × 58 cm</opis>
 <nazwa>KINDERKRAFT Bujaczek SWINGEE grey</nazwa>
 <cena>224.13</cena>
 <VAT>23</VAT>
-<ilosc>23</ilosc>
+<ilosc>22</ilosc>
 <stan>duża ilość</stan>
 <EAN>5902533928828</EAN>
 <grupa>KINDERKRAFT/BUJACZKI</grupa>
@@ -177890,7 +177890,7 @@ Skóra dziecka jest wyjątkowo narażona na wszelkie odparzenia, tarczka smoczka
 <nazwa>LOVI 22/907 Smoczek silikonowy dynamiczny 6-18m 2 szt Harmony Girl</nazwa>
 <cena>24.66</cena>
 <VAT>5</VAT>
-<ilosc>12</ilosc>
+<ilosc>11</ilosc>
 <stan>duża ilość</stan>
 <EAN>5901691853850</EAN>
 <grupa>LOVI/USPOKAJANIE</grupa>
@@ -261412,7 +261412,7 @@ Wymiary/waga: wymiary produktu (wys. x szer.)[cm]: 17x7, wymiary opakowania (wys
 <nazwa>NUK 750430 Nożyczki dla niemowląt zielone 528568</nazwa>
 <cena>16.99</cena>
 <VAT>23</VAT>
-<ilosc>4</ilosc>
+<ilosc>3</ilosc>
 <stan>mała ilość</stan>
 <EAN>4008600443209</EAN>
 <grupa>NUK/AKCESORIA</grupa>
@@ -261834,7 +261834,7 @@ Wybierając gryzak Hold My Own™ – Jabłko, zapewniasz swojemu dziecku nie ty
 <nazwa>OBALL 16762-6 Zestaw gryzaków z grzechotką Smoother Pals lew i słoń 3m+</nazwa>
 <cena>25.98</cena>
 <VAT>23</VAT>
-<ilosc>40</ilosc>
+<ilosc>39</ilosc>
 <stan>duża ilość</stan>
 <EAN>074451167629</EAN>
 <grupa>OBALL</grupa>
@@ -267492,17 +267492,6 @@ Przeznaczone dla dzieci powyżej 3 lat.  Zawsze nadzoruj dziecko podczas użytko
 <opis/>
 </b2b>
 <b2b>
-<kod>779715</kod>
-<nazwa>POLDAUN Kołdra Cottonella ultralekka 100x135</nazwa>
-<cena>40.68</cena>
-<VAT>23</VAT>
-<ilosc>0</ilosc>
-<stan>brak</stan>
-<EAN>5903753003739</EAN>
-<grupa>POLDAUN</grupa>
-<opis/>
-</b2b>
-<b2b>
 <kod>771417</kod>
 <nazwa>POLDAUN Kołdra COTTONELLA ultralekka 100x135</nazwa>
 <cena>39.52</cena>
@@ -267510,6 +267499,17 @@ Przeznaczone dla dzieci powyżej 3 lat.  Zawsze nadzoruj dziecko podczas użytko
 <ilosc>0</ilosc>
 <stan>brak</stan>
 <EAN/>
+<grupa>POLDAUN</grupa>
+<opis/>
+</b2b>
+<b2b>
+<kod>779715</kod>
+<nazwa>POLDAUN Kołdra Cottonella ultralekka 100x135</nazwa>
+<cena>40.68</cena>
+<VAT>23</VAT>
+<ilosc>0</ilosc>
+<stan>brak</stan>
+<EAN>5903753003739</EAN>
 <grupa>POLDAUN</grupa>
 <opis/>
 </b2b>
@@ -270676,8 +270676,8 @@ Cechy produktu:
 <nazwa>SCENTOS ST 40277 Pachnące kredki świecowe 20szt</nazwa>
 <cena>8.57</cena>
 <VAT>23</VAT>
-<ilosc>6</ilosc>
-<stan>średnia ilość</stan>
+<ilosc>5</ilosc>
+<stan>mała ilość</stan>
 <EAN>0194689402771</EAN>
 <grupa>DUMEL/SCENTOS</grupa>
 <opis>Roześmiane kredki w soczyście owocowych kolorach! Zestaw zawiera dwadzieścia zapachowych kredek świecowych, ozdobionych wesołymi buźkami. Każdej z kredek przypisany został inny zapach, sprawdź, czy uda ci się rozpoznać każdy z nich.
@@ -278078,7 +278078,7 @@ opakowanie zawiera 20 miękkich klocków .</opis>
 <nazwa>SMILY PLAY SP84953 Ciasto masa Szef kuchni</nazwa>
 <cena>26.51</cena>
 <VAT>23</VAT>
-<ilosc>2</ilosc>
+<ilosc>1</ilosc>
 <stan>mała ilość</stan>
 <EAN>5905375849535</EAN>
 <grupa>SMILY PLAY/ZABAWKI EDUKACYJNE</grupa>
@@ -295352,8 +295352,8 @@ Waga opakowania zbiorczego (kg): 0.57</opis>
 <nazwa>TREFL 10447 Puzzle 1000 Śpiący lew</nazwa>
 <cena>18.18</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5900511104479</EAN>
 <grupa>TREFL</grupa>
 <opis>Puzzle 1000 elementów przedstawiające śpiącego lwa. Po ułożeniu powstanie obrazek o wymiarach 68x48 cm. Wysoką jakość, nasycenie kolorów i bezpieczeństwo układania zapewnia kalandrowany papier odbijający światło, pokryty ekologicznymi farbami spożywczymi.</opis>
@@ -295560,8 +295560,8 @@ Waga opakowania zbiorczego (kg): 0.75</opis>
 <nazwa>TREFL 10922 Puzzle 1000 XMAS Coca-Cola Mikołaj przy kominku</nazwa>
 <cena>18.18</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5900511109221</EAN>
 <grupa>TREFL</grupa>
 <opis>Świąteczne puzzle Coca-Cola: Mikołaj przy kominku, składające się z 1000 elementów, przedstawiają Świętego Mikołaja i klasyczną butelkęąCoca Coli. Po ich ułożeniu powstanie obrazek w rozmiarach 683x480 mm.
@@ -295643,8 +295643,8 @@ Produkt wykonano w Polsce, przy użyciu wysokogatunkowych, ekologicznych materia
 <nazwa>TREFL 10930 Puzzle 1000 Szalona jazda</nazwa>
 <cena>18.18</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5900511109306</EAN>
 <grupa>TREFL</grupa>
 <opis>Seria DreamScapes przeniesie Cię do surrealistycznego, pełnego intensywnych kolorów, świata marzeń sennych.
@@ -295787,8 +295787,8 @@ Waga opakowania zbiorczego (kg): 0.75</opis>
 <nazwa>TREFL 10946 Puzzle 1000 St.Magdalena Dolomity, Włochy</nazwa>
 <cena>18.18</cena>
 <VAT>23</VAT>
-<ilosc>1</ilosc>
-<stan>mała ilość</stan>
+<ilosc>0</ilosc>
+<stan>brak</stan>
 <EAN>5900511109467</EAN>
 <grupa>TREFL</grupa>
 <opis>Puzzle St. Magdalena, Dolomity, Włochy, składające się z 1000 elementów, przedstawiają piękny widok na Dolomity we Włoszech. Po ich ułożeniu powstanie obrazek w rozmiarach 683x480 mm.
@@ -298638,8 +298638,8 @@ w tym aż 50 unikatowych figurek w kształcie zwierząt, które dodają układan
 <nazwa>TREFL 23019 Puzzle 300 Smiley na wakacjach</nazwa>
 <cena>13.61</cena>
 <VAT>23</VAT>
-<ilosc>6</ilosc>
-<stan>średnia ilość</stan>
+<ilosc>5</ilosc>
+<stan>mała ilość</stan>
 <EAN>5900511230192</EAN>
 <grupa>TREFL</grupa>
 <opis>Układanka składa się z 300 elementów i została zaprojektowana z myślą o wszystkich małych miłośniczkach i miłośnikach puzzli. Po jej ukończeniu powstanie obrazek o wymiarach 600x400 mm.
@@ -302392,7 +302392,7 @@ Wiek: 4 lata +</opis>
 <nazwa>TREFL 62612 Skillmatics Poke-In Art Bukiet kwiatów</nazwa>
 <cena>45.11</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>2</ilosc>
 <stan>mała ilość</stan>
 <EAN>5900511626124</EAN>
 <grupa>TREFL</grupa>
@@ -332871,7 +332871,7 @@ Wymiar opakowania: 19 x 4.5 x 2 (cm)</opis>
 <nazwa>WOOPIE 56713 Zdalnie sterowana RC koparka do skręcania</nazwa>
 <cena>21.76</cena>
 <VAT>23</VAT>
-<ilosc>3</ilosc>
+<ilosc>2</ilosc>
 <stan>mała ilość</stan>
 <EAN>5906280656713</EAN>
 <grupa>WOOPIE</grupa>
