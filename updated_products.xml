@@ -1503,7 +1503,7 @@
       <images>
         <image><![CDATA[https://zuja.lt/image/data/products/9/109/plus-plus-konstruktorius-dideles-600_109.png]]></image>
       </images>
-      <quantity>15</quantity>
+      <quantity>16</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5710409200172</barcode>
     </product>
@@ -2593,7 +2593,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/7/207/splat-planet-marscaronkineliai-su-flomasteriais-kosmosas_207.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/7/207/splat-planet-marscaronkineliai-su-flomasteriais-kosmosas_813d47c4af0d231c35c9f1bc082ac961.jpg]]></image>
       </images>
-      <quantity>56</quantity>
+      <quantity>55</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>2780015671201</barcode>
     </product>
@@ -9637,7 +9637,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/9/739/delconsterilized-oblique_1742216546.png]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/9/739/delcon-0111_1742216592.jpg]]></image>
       </images>
-      <quantity>7</quantity>
+      <quantity>5</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5425020500463</barcode>
     </product>
@@ -10564,7 +10564,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/4/804/yoyo-spinstar-juodas_2477a628dc00302c24b8fabfd2eb2f26.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/4/804/yoyo-spinstar-juodas_e143fe05e718182b554fec5e56a26125.jpg]]></image>
       </images>
-      <quantity>16</quantity>
+      <quantity>14</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4260243182338</barcode>
     </product>
@@ -10636,7 +10636,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/8/808/yoyo-zaislas-arrow-melynas_032f0b3c7b78232cf0527a81c58e4ba9.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/8/808/yoyo-zaislas-arrow-melynas_4d37d9460c58ce1bcee308ffe2b4dc40.jpg]]></image>
       </images>
-      <quantity>28</quantity>
+      <quantity>27</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>4260243451472</barcode>
     </product>
@@ -13124,7 +13124,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/6/966/splat-planet-tapyba-pagal-skaicius-dinozauras-30x40-cm_59f61af5642983ea565b9413283a6907.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/6/966/splat-planet-tapyba-pagal-skaicius-dinozauras-30x40-cm_c66694b459f2d3ab57d77d76dcca3137.jpg]]></image>
       </images>
-      <quantity>2</quantity>
+      <quantity>1</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639145485</barcode>
     </product>
@@ -13181,7 +13181,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/9/969/splat-planet-tapyba-pagal-skaicius-tigras-30x40-cm_959911dbcfb289d73c2a671423928297.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/9/969/splat-planet-tapyba-pagal-skaicius-tigras-30x40-cm_8402f010458d6d81cd33856fbd478b3f.jpg]]></image>
       </images>
-      <quantity>13</quantity>
+      <quantity>12</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639145522</barcode>
     </product>
@@ -15595,7 +15595,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/0/1180/ludi-sensoriniai-kamuoliukai-3-vnt_0eeba9d192a42b77cad4dd10c612e3c6.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/0/1180/ludi-sensoriniai-kamuoliukai-3-vnt_4f4c3532c393c00ec4a6fe00f31adc16.jpg]]></image>
       </images>
-      <quantity>6</quantity>
+      <quantity>5</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300084</barcode>
     </product>
@@ -16138,7 +16138,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/3/1213/ludi-pripuciamas-vandens-kilimelis_f4a6f3dc40bcf52958fd6db43f45e62a.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/3/1213/ludi-pripuciamas-vandens-kilimelis_7ee5fcc71b0aced2d7216e80ad645f78.jpg]]></image>
       </images>
-      <quantity>23</quantity>
+      <quantity>22</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300787</barcode>
     </product>
@@ -16403,7 +16403,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/8/1228/splat-planet-tapyba-pagal-skaicius-drugelis-30x40-cm_12293e89a9260e612cad4190eac3d1b6.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/8/1228/splat-planet-tapyba-pagal-skaicius-drugelis-30x40-cm_75a2d86be96a9079e16e6c4aff3661a8.jpg]]></image>
       </images>
-      <quantity>2</quantity>
+      <quantity>1</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639146383</barcode>
     </product>
@@ -16536,7 +16536,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/5/1235/ludi-suktukai-3-vnt_33b7e5925911ac6c10e83ae65e39b602.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/5/1235/ludi-suktukai-3-vnt_dd028396b368e80a904578353d288cd8.jpg]]></image>
       </images>
-      <quantity>1</quantity>
+      <quantity>0</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>3550833300954</barcode>
     </product>
@@ -18473,7 +18473,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/6/1356/splat-planet-tapyba-pagal-skaicius-stegozauras-30x40-cm_9d2049397569a13f2757ada7ff37b77c.png]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/6/1356/splat-planet-tapyba-pagal-skaicius-stegozauras-30x40-cm_02e840a1b666a14d42053f3c03bae41f.png]]></image>
       </images>
-      <quantity>38</quantity>
+      <quantity>37</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639146604</barcode>
     </product>
@@ -18492,7 +18492,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/7/1357/splat-planet-tapyba-pagal-skaicius-pingvinas-30x40-cm_364d60863873c3699738a887beb58246.png]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/7/1357/splat-planet-tapyba-pagal-skaicius-pingvinas-30x40-cm_235030f54757eb628e9fd902b003f558.png]]></image>
       </images>
-      <quantity>4</quantity>
+      <quantity>3</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639146659</barcode>
     </product>
@@ -19998,7 +19998,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/5/1455/splat-planet-marscaronkineliai-su-flomasteriais-vienaragis-balerina_1455.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/5/1455/splat-planet-marscaronkineliai-su-flomasteriais-vienaragis-balerina_5213a4da8a7482b985af25c6ce795d11.jpg]]></image>
       </images>
-      <quantity>537</quantity>
+      <quantity>538</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>5060639140916</barcode>
     </product>
@@ -26401,7 +26401,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/7/355207/cozy-porch-wall-art-zuja_1748259004.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/7/355207/cozy-porch-poster-zuja_1748259004.jpg]]></image>
       </images>
-      <quantity>192</quantity>
+      <quantity>191</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>8906139541556</barcode>
     </product>
@@ -26456,7 +26456,7 @@
         <image><![CDATA[https://zuja.lt/image/data/products/0/355210/camping-wall-art-zuja_1748259414.jpg]]></image>
         <image><![CDATA[https://zuja.lt/image/data/products/0/355210/camping-puzzle-zuja_1748259415.jpg]]></image>
       </images>
-      <quantity>175</quantity>
+      <quantity>174</quantity>
       <barcode_format>EAN</barcode_format>
       <barcode>8906139541648</barcode>
     </product>
